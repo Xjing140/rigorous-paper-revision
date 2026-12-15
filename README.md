@@ -4,7 +4,7 @@
 
 [简体中文](README.zh-CN.md) · [Skill instructions](SKILL.md) · [Changelog](CHANGELOG.md) · [Evaluation](evaluation/EVALUATION_PROTOCOL.md)
 
-![Version](https://img.shields.io/badge/version-2.2.0-blue) ![Regression scenarios](https://img.shields.io/badge/regression%20scenarios-43-blue) ![License](https://img.shields.io/badge/license-pending-lightgrey)
+![Version](https://img.shields.io/badge/version-2.2.0-blue) ![Regression scenarios](https://img.shields.io/badge/regression%20scenarios-43-blue) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 An evidence-first Agent Skill for manuscript review, peer-review responses, scientific auditing and academic revision. Designed for researchers with limited time and resources: independently identify real problems, then select only the work necessary for the current revision round.
 
@@ -24,7 +24,7 @@ An evidence-first Agent Skill for manuscript review, peer-review responses, scie
 For a host supporting the Agent Skills directory format, clone or download the repository and install the **whole repository folder** as a skill named `rigorous-paper-revision` using the host's documented installation method. `SKILL.md` is the entry point; keep its relative reference and evaluation paths intact. Host-specific discovery, permissions and execution vary. This package is instructions and templates, not a standalone app or a trained model.
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/rigorous-paper-revision.git
+git clone https://github.com/Xjing140/rigorous-paper-revision.git
 cd rigorous-paper-revision
 ```
 
