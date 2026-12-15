@@ -28,7 +28,7 @@ git clone https://github.com/Xjing140/rigorous-paper-revision.git
 cd rigorous-paper-revision
 ```
 
-Replace the placeholder URL after publishing your own repository. In a chat environment without skill installation, provide `SKILL.md` and the relevant referenced modules as files, and request that the assistant follow them. Follow the host's file-access and privacy rules.
+In a chat environment without skill installation, provide `SKILL.md` and the relevant referenced modules as files, and request that the assistant follow them. Follow the host's file-access and privacy rules.
 
 Example prompt:
 
@@ -68,6 +68,7 @@ rigorous-paper-revision/
 ├── README.zh-CN.md                # Chinese documentation
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
+├── LICENSE                       # MIT License
 ├── SECURITY.md
 ├── references/                   # Specialist modules and generalized examples
 ├── evaluation/                   # 43 scenarios and evaluation protocol
@@ -93,4 +94,4 @@ These checks verify required files, frontmatter, referenced paths, scenario IDs 
 
 The public bundle contains generalized examples rather than source manuscripts, review letters, raw results or private datasets. Review all contents for confidentiality and third-party rights before publishing. Do not submit confidential materials to issues or pull requests. See [publishing checklist](docs/PUBLISHING.md).
 
-**License pending owner approval.** No open-source license is granted by this package. A proposed MIT template is provided in `docs/LICENSE-MIT.template`; complete it and place it at the repository root as `LICENSE` only if you have the rights and choose to grant that license. See [contributing](CONTRIBUTING.md).
+**License: MIT.** This project is distributed under the [MIT License](LICENSE). Retain the copyright and license notice as required by the license. This license does not grant rights to third-party manuscripts, review letters, or datasets. See [contributing](CONTRIBUTING.md).
