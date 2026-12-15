@@ -24,7 +24,7 @@
 推荐启动指令：
 
 ```text
-启用 Rigorous Paper Revision 2.2。
+启用 Rigorous Paper Revision。
 采用独立审稿、有限成本、最小充分修改模式。
 独立发现真实核心问题，优先解决本轮审稿义务。
 不主动新增高成本实验，不重复提出已关闭问题。
