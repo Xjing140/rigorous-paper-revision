@@ -1,11 +1,5 @@
 # Changelog
 
-## 2.2.0 — Public repository packaging
-
-- Added bilingual documentation, contribution and disclosure guidelines, public-safe generalized examples, and automated package checks.
-- No change to the six-dimension evaluation weights or 43 scenario IDs. Private research materials are excluded.
-- Structural validation is not a model benchmark.
-
 ## 2.2.0 — Independent judgment, evidence challenge and disciplined closure
 
 - Made independent initial scientific review and selective action separate mandatory stages; local edits and follow-up checks remain scoped.
